@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "488122735124",
+    "project_id": "oxygen-myanmar",
+    "storage_bucket": "oxygen-myanmar.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488122735124:android:197ef6c0a809c343686501",
+        "android_client_info": {
+          "package_name": "com.example.flutter_tutorial"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "488122735124-v4glletgc4bamhjm6fsf0ci6jbqtips7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.flutter_tutorial",
+            "certificate_hash": "9ce90cbabcaa3c0d5075c9fd4a63f92e6857ce23"
+          }
+        },
+        {
+          "client_id": "488122735124-o2rpfs96s598i04orrs5ujumdipqjmuo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7msJzc6_kJmqrDifehaeuUJP2k2UKTFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "488122735124-o2rpfs96s598i04orrs5ujumdipqjmuo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
